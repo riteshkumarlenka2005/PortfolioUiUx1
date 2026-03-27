@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+}
+
+:root {
+  --bg: #0a0a0a;
+  --fg: #f5f5f5;
+  --accent: #ffffff;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  overflow-x: hidden;
+}
+
+/* Custom cursor or other global styles if needed */
+.split-text-container {
+  clip-path: inset(0 0 0 0);
+}
+
+.hero-split-top {
+  clip-path: inset(0 0 50% 0);
+}
+
+.hero-split-bottom {
+  clip-path: inset(50% 0 0 0);
+}
+
+/* Text Reveal Animation Classes */
+.reveal-text {
+  overflow: hidden;
+}
+
+.reveal-text span {
+  display: inline-block;
+  transform: translateY(100%);
+}
+
+/* Magnetic Button Container */
+.magnetic-wrap {
+  display: inline-block;
+}
+
+/* Smooth scrolling container */
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
